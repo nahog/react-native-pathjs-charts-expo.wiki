@@ -2,9 +2,9 @@
 
 Chart Types
 
-- [Bar Charts](bar/index.md)
-- [Radar Charts](radar/index.md)
-- [Scatterplot Charts](scatterplot/index.md)
-- [SmoothLine Charts](smoothline/index.md)
-- [StockLine Charts](stockline/index.md)
-- [Tree Charts](tree/index.md)
+- [Bar Charts]()
+- [Radar Charts]()
+- [Scatterplot Charts](https://snack.expo.io/@nahog/cmVhY3)
+- [SmoothLine Charts]()
+- [StockLine Charts]()
+- [Tree Charts]()
